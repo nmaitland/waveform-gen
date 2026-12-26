@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "fxgen")(type "KiCad")(uri "${KIPRJMOD}/fx-gen.kicad_sym")(options "")(descr "fx-gen symbols"))
+)
